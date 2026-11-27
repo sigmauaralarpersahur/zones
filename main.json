@@ -1551,7 +1551,7 @@
         "name": "Geometry Dash (Remake)",
         "username": "sigmauaralarpersahur",
         "repository": "html5",
-        "path": "web-dashers",
+        "path": "geometry-dash-remake",
         "branch": "main",
         "icon": "icon.svg",
         "html": "index.html",
