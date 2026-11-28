@@ -604,17 +604,11 @@
     },
     {
         "id": 53,
-        "name": "Undertale",
-        "username": "sigmauaralarpersahur",
-        "repository": "gamemaker",
-        "path": "undertale",
-        "branch": "main",
-        "icon": "icon.png",
-        "html": "index.html",
-        "author": "Toby Fox",
-        "authorLink": "https://undertale.com/",
+        "name": "MartyGX Launcher",
+        "cover": "https://gx-launcher.github.io/resources/main.png",
+        "url": "https://martygx.github.io/"
         "special": [
-            "GameMaker"
+            "Advertisement"
         ]
     },
     {
@@ -2660,21 +2654,6 @@
         "special": [
             "EmulatorJS",
             "NES"
-        ]
-    },
-    {
-        "id": 192,
-        "name": "Hollow Knight: Silksong",
-        "username": "sigmauaralarpersahur",
-        "repository": "unity",
-        "path": "hollow-knight-silksong",
-        "branch": "main",
-        "icon": "icon.png",
-        "html": "index.html",
-        "author": "Team Cherry",
-        "authorLink": "https://www.teamcherry.com.au/",
-        "special": [
-            "Unity"
         ]
     },
     {
