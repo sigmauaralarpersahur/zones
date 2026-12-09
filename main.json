@@ -3564,5 +3564,20 @@
         "special": [
             "Unity"
         ]
+    },
+    {
+        "id": 253,
+        "name": "Crazy Cattle 3d",
+        "username": "sigmauaralarpersahur",
+        "repository": "godot",
+        "path": "crazy-cattle-3d",
+        "branch": "main",
+        "icon": "icon.png",
+        "html": "index.html",
+        "author": "anna",
+        "authorLink": "https://4nn4t4t.itch.io/crazycattle3d/",
+        "special": [
+            "Godot"
+        ]
     }
 ]
